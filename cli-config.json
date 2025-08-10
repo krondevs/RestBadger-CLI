@@ -1,0 +1,6 @@
+{
+  "server_url": "http://localhost:3308",
+  "apikey": "gorms",
+  "default_database": "apix24",
+  "master_key": "RestBadger-Test-Key-32-bytes-lon"
+}
